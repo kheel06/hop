@@ -2,6 +2,7 @@ import { AppLayout } from "@/components/layout/AppLayout"
 import { Navbar, type NavItem } from "@/components/layout/Navbar"
 import { useActiveSection } from "@/hooks/useActiveSection"
 import { AboutSection } from "@/sections/AboutSection"
+import { BrandsSection } from "@/sections/BrandsSection"
 import { ContactSection } from "@/sections/ContactSection"
 import { HeroSection } from "@/sections/HeroSection"
 import { ProcessSection } from "@/sections/ProcessSection"
@@ -14,6 +15,7 @@ const navItems: NavItem[] = [
   { id: "services", label: "Services" },
   { id: "projects", label: "Projects" },
   { id: "process", label: "Process" },
+  { id: "brands", label: "Brands" },
   { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
 ]
@@ -34,6 +36,7 @@ export default function App() {
         <ServicesSection />
         <ProjectsSection />
         <ProcessSection />
+        <BrandsSection />
         <AboutSection />
         <ContactSection />
       </main>

@@ -1,4 +1,14 @@
-export type ProjectCategory = "Carts" | "Kiosks" | "Custom"
+export type ProjectCategory =
+  | "Carts"
+  | "Kiosks"
+  | "Mall Kiosks"
+  | "Custom"
+  | "Food Trailer"
+  | "Outdoor Kiosk"
+  | "Collapsible Grazing Table"
+  | "Collapsible/Folding Event Carts"
+  | "Custom Built Tables"
+  | "Specialized Custom Built Push Cart"
 
 export interface TrustItem {
   label: string
@@ -90,86 +100,80 @@ export const services: ServiceItem[] = [
     bullets: ["Protective packaging", "Site coordination", "Install support (confirm)"],
     icon: "delivery",
   },
-  {
-    title: "Electrical / POS + Lighting Integration",
-    description: "Clean, retail-ready power and device integration so your setup looks premium and works on day one.",
-    bullets: ["Concealed cable management", "Outlet / USB placement (as needed)", "POS / iPad mounts + device shelving"],
-    icon: "electrical",
-  },
 ]
 
 export const projects: ProjectItem[] = [
   {
-    title: "Folding Cart with Storage & Signage",
-    category: "Carts",
+    title: "Grazing Table",
+    category: "Collapsible Grazing Table",
     outcome: "Reduced setup time by ~50% with efficient folding mechanism.",
-    image: { src: "/images/project1.jpg", alt: "HOP Fabrication folding cart project" },
+    image: { src: "/images/project1.jpg", alt: "HOP Fabrication collapsible grazing table project" },
   },
   {
-    title: "Mall Kiosk Build — Premium Finish",
-    category: "Kiosks",
-    outcome: "Improved presentation and durability for high-traffic retail environment.",
-    image: { src: "/images/project2.jpg", alt: "HOP Fabrication mall kiosk project" },
+    title: "Premium Finish",
+    category: "Food Trailer",
+    outcome: "Mobile food service solution with professional lighting and branding for high-visibility operations.",
+    image: { src: "/images/project2.jpg", alt: "HOP Fabrication food trailer project" },
   },
   {
-    title: "Custom Fabrication — Mixed Materials",
-    category: "Custom",
-    outcome: "Built to spec and installed on schedule with professional finish.",
-    image: { src: "/images/project3.jpg", alt: "HOP Fabrication custom fabrication project" },
+    title: "Premium Build",
+    category: "Mall Kiosks",
+    outcome: "Professional mall kiosk with custom branding and LED lighting for high-traffic retail locations.",
+    image: { src: "/images/project3.jpg", alt: "HOP Fabrication mall kiosk project" },
   },
   {
-    title: "Collapsible Food Cart — Branded Design",
-    category: "Carts",
-    outcome: "Portable solution with custom branding for food service operations.",
-    image: { src: "/images/project4.jpg", alt: "HOP Fabrication food cart project" },
+    title: "Branded Design",
+    category: "Outdoor Kiosk",
+    outcome: "Weather-resistant outdoor kiosk with custom branding perfect for exterior retail locations.",
+    image: { src: "/images/project4.jpg", alt: "HOP Fabrication outdoor kiosk project" },
   },
   {
-    title: "Retail Kiosk — Modern Aesthetic",
+    title: "Modern Aesthetic",
     category: "Kiosks",
     outcome: "Sleek design meets mall requirements with enhanced functionality.",
     image: { src: "/images/project5.jpg", alt: "HOP Fabrication retail kiosk project" },
   },
   {
-    title: "Custom Counter Build — Professional Grade",
+    title: "Professional Grade",
     category: "Custom",
     outcome: "Tailored fabrication solution meeting specific client requirements.",
     image: { src: "/images/project6.jpg", alt: "HOP Fabrication custom counter project" },
   },
   {
-    title: "Mobile Cart System — Versatile Design",
-    category: "Carts",
-    outcome: "Multi-purpose cart solution adaptable for various retail applications.",
-    image: { src: "/images/project7.jpg", alt: "HOP Fabrication mobile cart project" },
+    title: "Event Setup",
+    category: "Collapsible Grazing Table",
+    outcome: "Elegant collapsible grazing table with tiered display for catering and event services.",
+    image: { src: "/images/project7.jpg", alt: "HOP Fabrication collapsible grazing table project" },
   },
   {
-    title: "Premium Mall Kiosk — Enhanced Features",
-    category: "Kiosks",
-    outcome: "Feature-rich kiosk design with integrated storage and display capabilities.",
-    image: { src: "/images/project8.jpg", alt: "HOP Fabrication premium kiosk project" },
+    title: "Premium Design",
+    category: "Collapsible/Folding Event Carts",
+    outcome: "Space-efficient folding event cart with premium finish and integrated LED lighting.",
+    image: { src: "/images/project8.jpg", alt: "HOP Fabrication collapsible folding event cart project" },
   },
   {
-    title: "Specialized Custom Build — Unique Requirements",
-    category: "Custom",
+    title: "Push Cart Design",
+    category: "Specialized Custom Built Push Cart",
     outcome: "Custom fabrication project designed to meet unique operational needs.",
-    image: { src: "/images/project9.jpg", alt: "HOP Fabrication specialized custom project" },
+    image: { src: "/images/project9.jpg", alt: "HOP Fabrication specialized custom built push cart project" },
   },
   {
-    title: "Compact Folding Cart — Space Efficient",
-    category: "Carts",
-    outcome: "Maximized storage capacity with minimal footprint for tight retail spaces.",
-    image: { src: "/images/project10.jpg", alt: "HOP Fabrication compact cart project" },
+    title: "Compact Design",
+    category: "Mall Kiosks",
+    outcome: "Compact mall kiosk with optimized footprint and modern aesthetic for tight retail spaces.",
+    image: { src: "/images/project10.jpg", alt: "HOP Fabrication mall kiosk project" },
   },
   {
-    title: "Premium Display Kiosk — Brand Showcase",
-    category: "Kiosks",
-    outcome: "Elevated brand presence with professional display and lighting integration.",
-    image: { src: "/images/project11.jpg", alt: "HOP Fabrication display kiosk project" },
+    title: "Outdoor Display",
+    category: "Collapsible Grazing Table",
+    outcome: "Professional outdoor grazing table with lighting and floral accents for upscale events.",
+    image: { src: "/images/project11.jpg", alt: "HOP Fabrication collapsible grazing table project" },
   },
   {
-    title: "Custom Workstation Build — Tailored Solution",
-    category: "Custom",
+    title: "Tailored Solution",
+    category: "Custom Built Tables",
     outcome: "Specialized workstation designed for specific operational workflow requirements.",
-    image: { src: "/images/project12.jpg", alt: "HOP Fabrication custom workstation project" },
+    image: { src: "/images/project12.jpg", alt: "HOP Fabrication custom built tables project" },
   },
 ]
 

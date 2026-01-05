@@ -15,9 +15,9 @@ export function HeroSection() {
         <Container className="relative py-12 sm:py-16">
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <Reveal>
-              <p className="text-sm font-semibold tracking-[0.18em] text-brand-gold">
-                {site.companyName.toUpperCase()}
-              </p>
+                  <p className="text-base font-extrabold tracking-[0.18em] text-brand-gold sm:text-lg">
+                    {site.companyName.toUpperCase()}
+                  </p>
               <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
                 {site.heroHeadline}
               </h1>

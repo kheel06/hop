@@ -43,7 +43,15 @@ export function Navbar({
             href="#home"
             className="min-w-0 font-extrabold tracking-tight text-foreground"
             aria-label={`${companyName} - Home`}
-            onClick={() => setOpen(false)}
+            onClick={(e) => {
+              e.preventDefault()
+              setOpen(false)
+              const element = document.getElementById("home")
+              if (element) {
+                const top = element.getBoundingClientRect().top + window.pageYOffset - NAV_HEIGHT_PX
+                window.scrollTo({ top, behavior: "smooth" })
+              }
+            }}
           >
             <span className="text-brand-gold">HOP</span>{" "}
             <span className="hidden sm:inline">Fabrications Inc.</span>
@@ -56,11 +64,19 @@ export function Navbar({
                 href={`#${item.id}`}
                 aria-current={item.id === activeId ? "page" : undefined}
                 className={cn(
-                  "rounded-md px-3 py-2 text-sm font-semibold transition",
+                  "rounded-md px-3 py-2 text-sm font-semibold transition-all duration-200",
                   item.id === activeId
-                    ? "bg-accent text-foreground"
-                    : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                    ? "bg-brand-gold/20 text-foreground"
+                    : "text-muted-foreground hover:bg-brand-gold/10 hover:text-foreground"
                 )}
+                onClick={(e) => {
+                  e.preventDefault()
+                  const element = document.getElementById(item.id)
+                  if (element) {
+                    const top = element.getBoundingClientRect().top + window.pageYOffset - NAV_HEIGHT_PX
+                    window.scrollTo({ top, behavior: "smooth" })
+                  }
+                }}
               >
                 {item.label}
               </a>
@@ -99,12 +115,20 @@ export function Navbar({
                   key={item.id}
                   href={`#${item.id}`}
                   className={cn(
-                    "rounded-md px-3 py-3 text-sm font-semibold transition",
+                    "rounded-md px-3 py-3 text-sm font-semibold transition-colors",
                     item.id === activeId
-                      ? "bg-accent text-foreground"
-                      : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                      ? "bg-brand-gold/20 text-foreground"
+                      : "text-muted-foreground hover:bg-brand-gold/10 hover:text-foreground"
                   )}
-                  onClick={() => setOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault()
+                    setOpen(false)
+                    const element = document.getElementById(item.id)
+                    if (element) {
+                      const top = element.getBoundingClientRect().top + window.pageYOffset - NAV_HEIGHT_PX
+                      window.scrollTo({ top, behavior: "smooth" })
+                    }
+                  }}
                 >
                   {item.label}
                 </a>

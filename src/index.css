@@ -50,12 +50,12 @@
   --radius: 0.75rem;
 
   /* Brand palette (light) */
-  --background: #E6E3DA; /* off-white */
+  --background: #FFFFFF; /* pure white */
   --foreground: #2F2E37; /* charcoal */
 
-  --card: #F2F0EA;
+  --card: #FFFFFF;
   --card-foreground: #2F2E37;
-  --popover: #F2F0EA;
+  --popover: #FFFFFF;
   --popover-foreground: #2F2E37;
 
   --primary: #C19220; /* gold */
@@ -154,5 +154,20 @@
   h2,
   h3 {
     @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  @keyframes scroll-right {
+    0% {
+      transform: translateX(calc(-100% / 3));
+    }
+    100% {
+      transform: translateX(0%);
+    }
+  }
+
+  .animate-scroll-right {
+    animation: scroll-right 80s linear infinite;
   }
 }
